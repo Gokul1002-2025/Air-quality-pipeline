@@ -261,7 +261,7 @@ pip install -r requirements.txt
 
 ---
 
-## Key takeaways
+## Key takeaways:
 
 - Columnar storage (parquet/DuckDB) is not just theoretically faster — benchmarks show 21–43× over row-based SQLite on this dataset
 - Hive-style partitioning is standard for a reason: loading one month touches one file instead of 5.8M rows
